@@ -1,0 +1,1 @@
+{"description":"Out of Tokens, Mid-Sentence — the funniest one-line error message an AI agent shows when it runs out of tokens mid-sentence (make.fun bounty entry)","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"makefun-u-kiencx-out-of-tokens-mid-sentence-00f60233","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
